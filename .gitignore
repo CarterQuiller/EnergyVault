@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build outputs
+artifacts/
+cache/
+dist/
+out/
+.next/
+coverage/
+coverage.json
+typechain-types/
+types/
+
+# Environment
+.env
+.env*.local
+
+# IDE
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Testing
+coverage/
+
+# Deployment
+deployments/
+fhevmTemp/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# ABI files (generated)
+abi/*.ts
+!abi/.gitkeep
+
