@@ -42,6 +42,6 @@ npm-debug.log*
 next-env.d.ts
 
 # ABI files (generated)
-abi/*.ts
-!abi/.gitkeep
+# abi/*.ts
+# !abi/.gitkeep
 
